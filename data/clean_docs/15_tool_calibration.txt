@@ -1,0 +1,18 @@
+DOCUMENT: Measuring Instrument Calibration
+CATEGORY: Quality Control
+DOCUMENT_ID: SOP-015
+
+PURPOSE:
+Ensure measuring instruments provide reliable measurement results.
+
+PROCEDURE:
+1. Identify the instrument using its unique ID.
+2. Verify its calibration status before use.
+3. Check the calibration due date.
+4. Do not use instruments with expired calibration.
+5. Report damaged or inaccurate instruments.
+6. Maintain calibration records.
+
+IMPORTANT:
+Calibration must follow the approved schedule and applicable standards.
+Only authorized personnel may perform or approve calibration.

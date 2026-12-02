@@ -1,0 +1,36 @@
+
+DOCUMENT: Machine Overheating Troubleshooting
+CATEGORY: Maintenance
+MACHINE: Industrial Assembly Machine
+DOCUMENT_ID: SOP-002
+
+PURPOSE:
+This document explains how operators should respond when a machine shows signs of overheating.
+
+COMMON CAUSES:
+1. Blocked ventilation openings.
+2. Excessive mechanical friction.
+3. Insufficient lubrication.
+4. Cooling fan malfunction.
+5. Continuous operation beyond approved limits.
+
+WARNING SIGNS:
+- Temperature alarm on the control panel.
+- Unusual burning smell.
+- Excessive heat around the motor.
+- Unexpected machine shutdown.
+
+RECOMMENDED ACTIONS:
+1. Stop the machine if overheating is suspected.
+2. Inform the maintenance technician.
+3. Allow the equipment to cool according to the approved procedure.
+4. Check ventilation openings for visible obstruction.
+5. Ask authorized maintenance personnel to inspect the motor and cooling system.
+6. Record the incident in the maintenance log.
+
+SAFETY:
+Do not touch hot components.
+Do not restart the machine until authorized personnel confirm that it is safe.
+
+REFERENCE:
+SOP-002 | Revision 1.0

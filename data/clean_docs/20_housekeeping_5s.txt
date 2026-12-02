@@ -1,0 +1,20 @@
+DOCUMENT: Manufacturing Workplace Housekeeping
+CATEGORY: Workplace Management
+DOCUMENT_ID: SOP-020
+
+PURPOSE:
+Maintain an organized, clean and safe manufacturing workplace.
+
+5S PRINCIPLES:
+1. Sort: Remove unnecessary items.
+2. Set in Order: Keep required tools in designated locations.
+3. Shine: Clean machines and work areas.
+4. Standardize: Follow established housekeeping practices.
+5. Sustain: Maintain discipline through regular audits.
+
+PROCEDURE:
+Perform routine workplace checks.
+Remove waste using designated disposal methods.
+Keep emergency exits and walkways clear.
+Report unsafe conditions to the supervisor.
+Record housekeeping audit observations.

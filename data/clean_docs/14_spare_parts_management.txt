@@ -1,0 +1,19 @@
+DOCUMENT: Spare Parts Inventory Management
+CATEGORY: Inventory Management
+DOCUMENT_ID: SOP-014
+
+PURPOSE:
+Ensure critical maintenance spare parts are available when required.
+
+PROCEDURE:
+1. Maintain an updated spare parts register.
+2. Record part number and description.
+3. Monitor available stock quantity.
+4. Define minimum stock levels for critical components.
+5. Record every issue and receipt.
+6. Report stock shortages to the responsible team.
+7. Review slow-moving and obsolete inventory.
+
+CONTROL:
+Only authorized employees may issue controlled spare parts.
+Use approved part numbers when requesting replacements.

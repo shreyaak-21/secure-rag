@@ -1,0 +1,19 @@
+DOCUMENT: Raw Material Handling Procedure
+CATEGORY: Material Management
+DOCUMENT_ID: SOP-016
+
+PURPOSE:
+Prevent material damage, contamination and identification errors.
+
+PROCEDURE:
+1. Verify material identification and part number.
+2. Check incoming material quantity.
+3. Inspect packaging for visible damage.
+4. Store materials in designated locations.
+5. Follow FIFO where applicable.
+6. Maintain traceability during material movement.
+7. Report damaged or unidentified material.
+
+SAFETY:
+Use approved lifting equipment for heavy materials.
+Follow site material-handling rules.

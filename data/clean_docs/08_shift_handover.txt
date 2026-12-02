@@ -1,0 +1,20 @@
+DOCUMENT: Production Shift Handover Procedure
+CATEGORY: Production Management
+DOCUMENT_ID: SOP-008
+
+PURPOSE:
+Ensure important production information is communicated between shifts.
+
+HANDOVER INFORMATION:
+1. Production plan and actual quantity.
+2. Machine downtime and breakdown details.
+3. Quality issues and rejected quantities.
+4. Pending maintenance activities.
+5. Material shortages.
+6. Safety incidents and unresolved hazards.
+
+PROCEDURE:
+Outgoing operators must update the shift log.
+Incoming operators must review pending issues.
+Both shifts should confirm critical information.
+Escalate unresolved production risks to the supervisor.

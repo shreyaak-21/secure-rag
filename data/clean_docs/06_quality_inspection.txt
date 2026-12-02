@@ -1,0 +1,18 @@
+DOCUMENT: Production Quality Inspection
+CATEGORY: Quality Control
+DOCUMENT_ID: SOP-006
+
+PURPOSE:
+Ensure manufactured components meet approved quality specifications.
+
+INSPECTION PROCEDURE:
+1. Verify the component part number and revision.
+2. Check dimensions using calibrated measuring instruments.
+3. Inspect the surface for scratches, cracks and defects.
+4. Compare results against the approved drawing.
+5. Record inspection results in the quality log.
+6. Separate nonconforming components from accepted material.
+
+SAFETY AND QUALITY:
+Only trained inspectors should perform final quality approval.
+Never release a rejected component without authorized disposition.

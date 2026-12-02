@@ -1,0 +1,41 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+
+# Python environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated data
+processed_data/
+vector_db/
+vector_db_*/
+**/vector_db*/
+*.sqlite3
+
+# Backup and old experiment files
+results/*backup*
+results/**/*backup*
+
+# Temporary files
+*.tmp
+*.bak

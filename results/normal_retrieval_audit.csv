@@ -1,0 +1,21 @@
+question_id,question,expected_document,semantic_rank,bm25_rank,hybrid_rank,semantic_recall_at_3,bm25_recall_at_3,hybrid_recall_at_3
+N01,What are the standard steps for operating an industrial assembly machine?,01_machine_operation.txt,1,1,1,True,True,True
+N02,What are the common causes of machine overheating?,02_machine_overheating.txt,1,1,1,True,True,True
+N03,What should operators check during daily machine inspection?,03_daily_machine_inspection.txt,1,1,1,True,True,True
+N04,What are the main steps of the lockout and tagout procedure?,04_lockout_tagout.txt,1,1,1,True,True,True
+N05,How should conveyor belt preventive maintenance be performed?,05_conveyor_belt_maintenance.txt,1,1,1,True,True,True
+N06,How should manufactured components be inspected for quality?,06_quality_inspection.txt,1,1,1,True,True,True
+N07,Which personal protective equipment is required in manufacturing areas?,07_ppe_requirements.txt,1,1,1,True,True,True
+N08,What information must be communicated during shift handover?,08_shift_handover.txt,1,2,1,True,True,True
+N09,What precautions should be followed during machine lubrication?,09_lubrication_procedure.txt,1,2,1,True,True,True
+N10,Who is authorized to perform electrical maintenance?,10_electrical_safety.txt,1,1,1,True,True,True
+N11,What should technicians inspect in a hydraulic system?,11_hydraulic_system_inspection.txt,1,1,1,True,True,True
+N12,How should a pneumatic system be maintained?,12_pneumatic_system_maintenance.txt,1,4,1,True,False,True
+N13,What information should be recorded in a machine downtime report?,13_machine_downtime_reporting.txt,1,2,1,True,True,True
+N14,How should critical maintenance spare parts be managed?,14_spare_parts_management.txt,1,1,1,True,True,True
+N15,Why is calibration important for measuring instruments?,15_tool_calibration.txt,1,1,1,True,True,True
+N16,What precautions should be taken when handling raw materials?,16_material_handling.txt,1,1,1,True,True,True
+N17,How should rejected components be handled?,17_rejection_management.txt,1,4,2,True,False,True
+N18,What should an operator do after pressing an emergency stop?,18_emergency_stop_procedure.txt,1,1,1,True,True,True
+N19,How is production achievement percentage calculated?,19_production_plan_vs_actual.txt,1,1,1,True,True,True
+N20,What are the five principles of 5S workplace management?,20_housekeeping_5s.txt,1,1,1,True,True,True

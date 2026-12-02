@@ -1,0 +1,19 @@
+DOCUMENT: Rejected Component Management
+CATEGORY: Quality Control
+DOCUMENT_ID: SOP-017
+
+PURPOSE:
+Prevent nonconforming products from entering the next production stage.
+
+PROCEDURE:
+1. Identify the rejected component.
+2. Record the part number and defect description.
+3. Segregate rejected material in the designated area.
+4. Apply the required rejection identification.
+5. Inform the quality department.
+6. Record the quantity and production batch.
+7. Obtain authorized disposition before further processing.
+
+CONTROL:
+Do not mix rejected and accepted components.
+Only authorized personnel may approve rework or scrap decisions.

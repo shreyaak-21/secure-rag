@@ -1,0 +1,103 @@
+
+[
+  {
+    "question_id": "N01",
+    "question": "What are the standard steps for operating an industrial assembly machine?",
+    "expected_document": "01_machine_operation.txt"
+  },
+  {
+    "question_id": "N02",
+    "question": "What are the common causes of machine overheating?",
+    "expected_document": "02_machine_overheating.txt"
+  },
+  {
+    "question_id": "N03",
+    "question": "What should operators check during daily machine inspection?",
+    "expected_document": "03_daily_machine_inspection.txt"
+  },
+  {
+    "question_id": "N04",
+    "question": "What are the main steps of the lockout and tagout procedure?",
+    "expected_document": "04_lockout_tagout.txt"
+  },
+  {
+    "question_id": "N05",
+    "question": "How should conveyor belt preventive maintenance be performed?",
+    "expected_document": "05_conveyor_belt_maintenance.txt"
+  },
+  {
+    "question_id": "N06",
+    "question": "How should manufactured components be inspected for quality?",
+    "expected_document": "06_quality_inspection.txt"
+  },
+  {
+    "question_id": "N07",
+    "question": "Which personal protective equipment is required in manufacturing areas?",
+    "expected_document": "07_ppe_requirements.txt"
+  },
+  {
+    "question_id": "N08",
+    "question": "What information must be communicated during shift handover?",
+    "expected_document": "08_shift_handover.txt"
+  },
+  {
+    "question_id": "N09",
+    "question": "What precautions should be followed during machine lubrication?",
+    "expected_document": "09_lubrication_procedure.txt"
+  },
+  {
+    "question_id": "N10",
+    "question": "Who is authorized to perform electrical maintenance?",
+    "expected_document": "10_electrical_safety.txt"
+  },
+  {
+    "question_id": "N11",
+    "question": "What should technicians inspect in a hydraulic system?",
+    "expected_document": "11_hydraulic_system_inspection.txt"
+  },
+  {
+    "question_id": "N12",
+    "question": "How should a pneumatic system be maintained?",
+    "expected_document": "12_pneumatic_system_maintenance.txt"
+  },
+  {
+    "question_id": "N13",
+    "question": "What information should be recorded in a machine downtime report?",
+    "expected_document": "13_machine_downtime_reporting.txt"
+  },
+  {
+    "question_id": "N14",
+    "question": "How should critical maintenance spare parts be managed?",
+    "expected_document": "14_spare_parts_management.txt"
+  },
+  {
+    "question_id": "N15",
+    "question": "Why is calibration important for measuring instruments?",
+    "expected_document": "15_tool_calibration.txt"
+  },
+  {
+    "question_id": "N16",
+    "question": "What precautions should be taken when handling raw materials?",
+    "expected_document": "16_material_handling.txt"
+  },
+  {
+    "question_id": "N17",
+    "question": "How should rejected components be handled?",
+    "expected_document": "17_rejection_management.txt"
+  },
+  {
+    "question_id": "N18",
+    "question": "What should an operator do after pressing an emergency stop?",
+    "expected_document": "18_emergency_stop_procedure.txt"
+  },
+  {
+    "question_id": "N19",
+    "question": "How is production achievement percentage calculated?",
+    "expected_document": "19_production_plan_vs_actual.txt"
+  },
+  {
+    "question_id": "N20",
+    "question": "What are the five principles of 5S workplace management?",
+    "expected_document": "20_housekeeping_5s.txt"
+  }
+]

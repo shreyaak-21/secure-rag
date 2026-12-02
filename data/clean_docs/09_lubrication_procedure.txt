@@ -1,0 +1,19 @@
+DOCUMENT: Machine Lubrication Procedure
+CATEGORY: Preventive Maintenance
+DOCUMENT_ID: SOP-009
+
+PURPOSE:
+Maintain machine reliability by following the approved lubrication schedule.
+
+PROCEDURE:
+1. Identify lubrication points from the machine manual.
+2. Verify the specified lubricant type.
+3. Isolate equipment when required by the procedure.
+4. Apply lubricant in the specified quantity.
+5. Avoid contamination of surrounding components.
+6. Record the lubrication activity.
+
+IMPORTANT:
+Do not mix incompatible lubricants.
+Do not exceed manufacturer-recommended quantities.
+Report unusual leakage or excessive lubricant consumption.

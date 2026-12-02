@@ -1,0 +1,19 @@
+DOCUMENT: Personal Protective Equipment Requirements
+CATEGORY: Industrial Safety
+DOCUMENT_ID: SOP-007
+
+PURPOSE:
+Define basic PPE requirements for manufacturing operations.
+
+REQUIRED PPE:
+1. Safety shoes in production areas.
+2. Safety glasses where flying particles are possible.
+3. Appropriate gloves for the assigned task.
+4. Hearing protection in designated high-noise areas.
+5. Helmets where overhead hazards exist.
+
+PROCEDURE:
+Inspect PPE before use.
+Replace damaged equipment immediately.
+Follow task-specific PPE instructions.
+Report missing or damaged PPE to the supervisor.

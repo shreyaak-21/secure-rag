@@ -1,0 +1,31 @@
+
+DOCUMENT: Lockout and Tagout Safety Procedure
+CATEGORY: Industrial Safety
+DOCUMENT_ID: SOP-004
+
+PURPOSE:
+Lockout and Tagout (LOTO) helps prevent unexpected equipment startup or release of hazardous energy during maintenance.
+
+GENERAL PROCEDURE:
+1. Notify affected employees that maintenance work will take place.
+2. Identify all energy sources connected to the equipment.
+3. Shut down the equipment using the approved shutdown procedure.
+4. Isolate the identified energy sources.
+5. Apply personal locks and identification tags according to site policy.
+6. Release or safely control stored energy.
+7. Verify the zero-energy state using the approved verification procedure.
+8. Begin maintenance only after isolation has been verified.
+
+RESTORING EQUIPMENT:
+1. Confirm that maintenance work is complete.
+2. Ensure all tools and materials are removed.
+3. Confirm that personnel are clear of the equipment.
+4. Remove locks and tags according to the authorized removal procedure.
+5. Notify affected employees before restarting equipment.
+
+SAFETY:
+Only trained and authorized personnel may perform LOTO.
+Never remove another person's lock unless the formal site-approved exception procedure is followed.
+
+REFERENCE:
+SOP-004 | Revision 1.0

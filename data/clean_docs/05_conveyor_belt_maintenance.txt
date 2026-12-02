@@ -1,0 +1,34 @@
+
+DOCUMENT: Conveyor Belt Preventive Maintenance
+CATEGORY: Mechanical Maintenance
+MACHINE: Industrial Conveyor System
+DOCUMENT_ID: SOP-005
+
+PURPOSE:
+This procedure describes routine maintenance checks for an industrial conveyor belt.
+
+INSPECTION POINTS:
+1. Inspect the belt surface for cracks and visible damage.
+2. Check belt alignment and tracking.
+3. Inspect rollers for unusual noise or wear.
+4. Check for material accumulation around the belt.
+5. Inspect belt tension according to manufacturer specifications.
+6. Verify that emergency stop devices are accessible.
+7. Check for loose or damaged mechanical components.
+
+MAINTENANCE ACTIONS:
+- Remove accumulated material only after safe isolation.
+- Report damaged belts to maintenance personnel.
+- Replace worn components according to manufacturer instructions.
+- Record all maintenance activities.
+
+FREQUENCY:
+Operators should perform visual checks at the beginning of each shift.
+Detailed preventive maintenance should follow the approved maintenance schedule.
+
+SAFETY:
+Never clean, adjust, or repair a moving conveyor.
+Follow the site-approved energy isolation procedure before maintenance.
+
+REFERENCE:
+SOP-005 | Revision 1.0

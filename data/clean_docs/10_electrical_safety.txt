@@ -1,0 +1,18 @@
+DOCUMENT: Electrical Safety Guidelines
+CATEGORY: Industrial Safety
+DOCUMENT_ID: SOP-010
+
+PURPOSE:
+Reduce electrical hazards during equipment operation and maintenance.
+
+SAFETY REQUIREMENTS:
+1. Only authorized personnel may work on electrical systems.
+2. Inspect cables and connectors for visible damage.
+3. Keep electrical panels closed during normal operation.
+4. Do not operate equipment with exposed wiring.
+5. Report electrical sparks, burning smells or repeated trips.
+6. Follow approved energy isolation procedures.
+
+EMERGENCY:
+Stop work and notify authorized personnel when an electrical hazard is identified.
+Never attempt unauthorized electrical repairs.

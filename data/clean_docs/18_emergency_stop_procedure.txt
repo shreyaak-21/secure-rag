@@ -1,0 +1,19 @@
+DOCUMENT: Emergency Stop Procedure
+CATEGORY: Industrial Safety
+DOCUMENT_ID: SOP-018
+
+PURPOSE:
+Describe the response when an immediate machine hazard is identified.
+
+PROCEDURE:
+1. Press the emergency stop device when necessary to prevent harm.
+2. Keep personnel away from the affected equipment.
+3. Inform the shift supervisor immediately.
+4. Notify maintenance and safety personnel.
+5. Investigate the cause before restarting.
+6. Reset the emergency stop only after authorization.
+7. Record the incident.
+
+IMPORTANT:
+An emergency stop does not replace the approved energy isolation procedure.
+Never bypass an emergency stop device.

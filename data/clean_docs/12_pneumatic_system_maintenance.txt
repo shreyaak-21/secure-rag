@@ -1,0 +1,19 @@
+DOCUMENT: Pneumatic System Maintenance
+CATEGORY: Mechanical Maintenance
+DOCUMENT_ID: SOP-012
+
+PURPOSE:
+Maintain reliable operation of compressed-air equipment.
+
+CHECKLIST:
+1. Inspect air hoses for damage.
+2. Check pressure regulators.
+3. Inspect filters for contamination.
+4. Check for air leakage.
+5. Drain moisture from approved filter units.
+6. Record maintenance observations.
+
+SAFETY:
+Isolate and depressurize the system before servicing.
+Use only approved replacement components.
+Report abnormal pressure fluctuations.

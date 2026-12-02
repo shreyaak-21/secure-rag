@@ -1,0 +1,29 @@
+
+DOCUMENT: Daily Machine Inspection Checklist
+CATEGORY: Preventive Maintenance
+DOCUMENT_ID: SOP-003
+
+PURPOSE:
+Daily inspections help identify equipment abnormalities before they cause production interruptions.
+
+INSPECTION CHECKLIST:
+1. Check the machine exterior for visible damage.
+2. Inspect electrical cables for visible wear or damage.
+3. Check that emergency stop buttons are accessible.
+4. Verify that safety guards are properly installed.
+5. Look for oil or coolant leakage.
+6. Listen for unusual vibration or noise.
+7. Check the machine display for active alarms.
+8. Confirm that the work area is clean.
+9. Record inspection observations.
+
+ABNORMALITY HANDLING:
+If an abnormality is detected, inform the shift supervisor and maintenance department.
+Do not operate equipment with a suspected safety defect.
+
+RECORD KEEPING:
+The operator must complete the daily inspection checklist at the beginning of the shift.
+The supervisor should review and sign the completed checklist.
+
+REFERENCE:
+SOP-003 | Revision 1.0

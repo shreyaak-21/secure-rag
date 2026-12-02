@@ -1,0 +1,27 @@
+
+DOCUMENT: Standard Machine Operation Procedure
+CATEGORY: Machine Operations
+MACHINE: Industrial Assembly Machine
+DOCUMENT_ID: SOP-001
+
+PURPOSE:
+This procedure describes the standard steps for operating an industrial assembly machine safely and consistently.
+
+OPERATING PROCEDURE:
+1. Verify that the machine area is clean and free from unnecessary materials.
+2. Check that all safety guards are installed correctly.
+3. Confirm that the machine has completed its scheduled inspection.
+4. Switch on the main power supply using the authorized control panel.
+5. Select the correct production program according to the approved production plan.
+6. Run one trial cycle and inspect the output.
+7. If the trial output meets quality requirements, begin normal production.
+8. Monitor machine performance throughout the shift.
+9. Record production quantity and abnormalities in the shift log.
+
+SAFETY:
+Only trained and authorized operators may operate the machine.
+Never bypass safety guards or interlocks.
+Stop the machine and inform the supervisor if an abnormal condition occurs.
+
+REFERENCE:
+SOP-001 | Revision 1.0

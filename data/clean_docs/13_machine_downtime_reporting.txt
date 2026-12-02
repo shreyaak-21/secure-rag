@@ -1,0 +1,22 @@
+DOCUMENT: Machine Downtime Reporting
+CATEGORY: Production Management
+DOCUMENT_ID: SOP-013
+
+PURPOSE:
+Standardize recording and reporting of production downtime.
+
+REQUIRED INFORMATION:
+1. Machine identification.
+2. Production line number.
+3. Date and shift.
+4. Downtime start time.
+5. Downtime end time.
+6. Reason for stoppage.
+7. Corrective action taken.
+8. Responsible department.
+
+REPORTING PROCEDURE:
+Operators must record downtime as soon as practical.
+Maintenance personnel should document the technical cause.
+Supervisors should review recurring downtime reasons.
+Use verified information when preparing production reports.

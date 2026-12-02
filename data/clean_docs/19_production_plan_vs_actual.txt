@@ -1,0 +1,24 @@
+DOCUMENT: Production Plan versus Actual Monitoring
+CATEGORY: Production Reporting
+DOCUMENT_ID: SOP-019
+
+PURPOSE:
+Monitor production achievement by comparing planned and actual quantities.
+
+REQUIRED DATA:
+1. Production date.
+2. Line number.
+3. Shift.
+4. Product or model.
+5. Planned quantity.
+6. Actual quantity.
+7. Downtime and loss reasons.
+
+CALCULATION:
+Achievement Percentage = (Actual Quantity / Planned Quantity) * 100
+
+REPORTING:
+Record verified production quantities.
+Investigate significant differences between plan and actual.
+Classify production losses using approved reason categories.
+Share the report with the responsible supervisor.

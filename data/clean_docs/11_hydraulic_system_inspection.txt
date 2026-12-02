@@ -1,0 +1,19 @@
+DOCUMENT: Hydraulic System Inspection
+CATEGORY: Maintenance
+DOCUMENT_ID: SOP-011
+
+PURPOSE:
+Identify hydraulic system abnormalities before equipment failure.
+
+INSPECTION POINTS:
+1. Check hydraulic fluid level.
+2. Inspect hoses for cracks and leakage.
+3. Observe pressure indicators for abnormal readings.
+4. Check fittings for visible damage.
+5. Listen for unusual pump noise.
+6. Record abnormalities.
+
+MAINTENANCE:
+Only qualified technicians should repair hydraulic systems.
+Depressurize the system according to the approved procedure before maintenance.
+Never search for hydraulic leaks using bare hands.
